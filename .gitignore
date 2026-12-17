@@ -1,0 +1,41 @@
+# 构建产物
+build/
+dist/
+*.spec.bak
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 测试输出与临时文件
+out/
+out_test/
+sniff_out.txt
+sniff_err.txt
+sniff_exe_out.txt
+sniff_exe_err.txt
+*.log
+
+# 下载产物
+*.mp4
+*.ts
+*.m3u8
+*.flv
+*.mkv
+*.webm
+
+# 证书与密钥（绝不入库）
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+certs/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
