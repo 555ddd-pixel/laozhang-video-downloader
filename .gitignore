@@ -39,3 +39,24 @@ certs/
 .idea/
 .DS_Store
 Thumbs.db
+
+# ---- 密钥与证书（强制忽略，追加于 2026-12-17）----
+*.cer
+*.jks
+*.keystore
+_revoked_*/
+.env
+.env.*
+*.env
+secrets/
+secret.json
+credentials.json
+*.token
+token.txt
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*.ppk
+*.ovpn
+
